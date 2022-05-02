@@ -11,7 +11,7 @@
   - 
 - :diamond_shape_with_a_dot_inside: 新主题 `Collider`(暂名)
   - 启发自`大型强子对撞机`中监测器生成的图片。[例子](https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg)
-- :sparkles: 星网计划
+- :sparkles: 星图计划
   + :stars: 提供一个展示大家灵感的窗口
     * :clipboard: 只要你觉得有趣的想法就都放在这里吧！
       - :star: 不需要完整
