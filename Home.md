@@ -8,7 +8,6 @@
 
 网站正在进行完全的升级，包括
 - :pushpin: 市场定位
-  - 
 - :diamond_shape_with_a_dot_inside: 新主题 `Collider`(暂名)
   - 启发自`大型强子对撞机`中监测器生成的图片。[例子](https://commons.wikimedia.org/wiki/File:CMS_Higgs-event.jpg)
 - :sparkles: 星图计划
